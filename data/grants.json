@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T12:38:37Z",
+  "updated": "2026-11-29T12:53:23Z",
   "grants": [
     {
       "id": "early-career-awards",
@@ -2883,6 +2883,25 @@
       "src": "fundsforNGOs (auto-found)",
       "auto": true,
       "found": "2026-11-28"
+    },
+    {
+      "id": "9aca6d08b0",
+      "title": "Harry Frank Guggenheim African Fellow Awards 2027-2028 ($10,000 grant)",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "any"
+      ],
+      "type": "Research grant",
+      "deadline": "2027-01-15",
+      "amount": "$10,000",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 15, 2027 Applications are open for the Harry Frank Guggenheim African Fellow Awards 2027-2028. The Harry Frank Guggenheim African Fellow Awards (formerly the Harry Frank Guggenheim Young African Scholars) recognize...",
+      "note": "Found automatically on 2026-11-29. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/11/28/harry-frank-guggenheim-african-fellow-awards-2027-2028/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-11-29"
     }
   ]
 }
