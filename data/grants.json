@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T12:53:23Z",
+  "updated": "2026-11-30T14:49:36Z",
   "grants": [
     {
       "id": "early-career-awards",
@@ -2902,6 +2902,63 @@
       "src": "Opportunity Desk, Africa (auto-found)",
       "auto": true,
       "found": "2026-11-29"
+    },
+    {
+      "id": "c080123905",
+      "title": "Innocent Chukwuma Social Impact (ICSI) Youth Fellowship Programme 2027-2028",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "humanities"
+      ],
+      "type": "Fellowship",
+      "deadline": "2027-01-08",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 8, 2027 Applications are open for the ICSI Youth Fellowship Programme 2027-2028. The ICSI Youth Fellowship Programme is the flagship initiative of the Chair. It supports young people to catalyse systems and sectoral...",
+      "note": "Found automatically on 2026-11-30. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/11/30/icsi-youth-fellowship-programme-2027-2028/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-11-30"
+    },
+    {
+      "id": "00f768d119",
+      "title": "Apply for UNESCO-Equatorial Guinea Fellowship Programme (Africa)",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "any"
+      ],
+      "type": "Fellowship",
+      "deadline": "2027-03-15",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "The UNESCO-Equatorial Guinea Fellowship Programme for Young Women Scientists in Africa is now accepting applications. This initiative aims to support young African women in the life sciences by offering financial grants to advance their...",
+      "note": "Found automatically on 2026-11-30. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/fellowships/apply-for-unesco-equatorial-guinea-fellowship-programme-africa/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-11-30"
+    },
+    {
+      "id": "633af8f5db",
+      "title": "Apply Now: Essential Grant Writing Skills Programme (Africa)",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "any"
+      ],
+      "type": "Fellowship",
+      "deadline": "2026-12-15",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "The Africa Research Excellence Fund (AREF) is inviting applications for its Grant-Writing Skills Programme scheduled for April to June 2027. This online programme is designed to empower early-career researchers in Africa with the skills...",
+      "note": "Found automatically on 2026-11-30. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/fellowships/apply-now-essential-grant-writing-skills-programme-africa/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-11-30"
     }
   ]
 }
