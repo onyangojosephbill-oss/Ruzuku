@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T14:49:36Z",
+  "updated": "2026-12-01T22:10:08Z",
   "grants": [
     {
       "id": "early-career-awards",
@@ -2959,6 +2959,25 @@
       "src": "fundsforNGOs (auto-found)",
       "auto": true,
       "found": "2026-11-30"
+    },
+    {
+      "id": "fa1b561a1f",
+      "title": "Jacobs CIFAR Research Fellowship Program 2027 (up to CHF 150,000)",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "humanities"
+      ],
+      "type": "Fellowship",
+      "deadline": "2027-01-13",
+      "amount": "Up to CHF 150,000",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 13, 2027 Applications are open for the Jacobs CIFAR Research Fellowship Program 2027. The Jacobs CIFAR Research Fellowship Program is a competitive fellowship for researchers who have completed their PhD within the past...",
+      "note": "Found automatically on 2026-12-01. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/01/jacobs-cifar-research-fellowship-program-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-01"
     }
   ]
 }
