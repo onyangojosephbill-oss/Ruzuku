@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T22:10:08Z",
+  "updated": "2026-12-03T03:23:14Z",
   "grants": [
     {
       "id": "early-career-awards",
@@ -2978,6 +2978,101 @@
       "src": "Opportunity Desk, Africa (auto-found)",
       "auto": true,
       "found": "2026-12-01"
+    },
+    {
+      "id": "9759628bf3",
+      "title": "United Nations OHCHR Minorities Fellowship Program 2027 (Funded)",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "any"
+      ],
+      "type": "Fellowship",
+      "deadline": "2027-01-31",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 31, 2027 Applications are open for the UN OHCHR Minorities Fellowship Program 2027. Launched in 2005, the Minorities Fellowship Programme (MFP) is OHCHR’s most comprehensive training programme for human rights defenders...",
+      "note": "Found automatically on 2026-12-03. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/02/un-ohchr-minorities-fellowship-program-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-03"
+    },
+    {
+      "id": "62f86a8866",
+      "title": "Royal Society Africa Prize 2027 (£15,000 grant)",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "health"
+      ],
+      "type": "Research grant",
+      "deadline": "2027-02-19",
+      "amount": "£15,000",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: February 19, 2027 Nominations are open for the Royal Society Africa Prize 2027. The Africa Prize is awarded to scientists based in Africa who are making an innovative contribution to the biological or physical sciences which...",
+      "note": "Found automatically on 2026-12-03. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/02/royal-society-africa-prize-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-03"
+    },
+    {
+      "id": "413adfe4f3",
+      "title": "Ghent University Special Research Fund – Doctoral Scholarships for Candidates from the Global South 2027",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "any"
+      ],
+      "type": "Research grant",
+      "deadline": "2027-02-09",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: February 9, 2027 Applications are open for the Ghent University Special Research Fund – Doctoral Scholarships for Candidates from the Global South 2027. With support from its “Special Research Fund” (BOF) Ghent University grants...",
+      "note": "Found automatically on 2026-12-03. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/02/ghent-university-special-research-fund-doctoral-scholarships-for-candidates-from-the-global-south-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-03"
+    },
+    {
+      "id": "762c70db49",
+      "title": "Aspire Coronation Trust Foundation Grant Cycle 2027",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "environment"
+      ],
+      "type": "Research grant",
+      "deadline": "2026-12-18",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: December 18, 2026 Applications are invited for the Aspire Coronation Trust Foundation Grant Cycle 2027. Aspire Coronation Trust Foundation is an award-winning organisation that addresses development challenges and related needs...",
+      "note": "Found automatically on 2026-12-03. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/02/aspire-coronation-trust-foundation-grant-cycle-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-03"
+    },
+    {
+      "id": "391b7b9128",
+      "title": "UNESCO-Equatorial Guinea Fellowship Programme for Young Women Scientists in Africa 2027 (up to $50,000)",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "any"
+      ],
+      "type": "Fellowship",
+      "deadline": "2027-03-15",
+      "amount": "Up to $50,000",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: March 15, 2027 Applications for the UNESCO-Equatorial Guinea Fellowship Programme for Young Women Scientists in Africa 2027 are now open. Globally, women make up only 33% of researchers (UNESCO Science Report 2021). The latest...",
+      "note": "Found automatically on 2026-12-03. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/01/unesco-equatorial-guinea-fellowship-programme-for-young-women-scientists-in-africa-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-03"
     }
   ]
 }
