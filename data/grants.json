@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T04:56:05Z",
+  "updated": "2026-12-05T12:51:37Z",
   "grants": [
     {
       "id": "early-career-awards",
@@ -3149,6 +3149,44 @@
       "src": "Opportunity Desk, Africa (auto-found)",
       "auto": true,
       "found": "2026-12-04"
+    },
+    {
+      "id": "4d6aaa074d",
+      "title": "Cornell Tech Digital Life Initiative Postdoc Fellowship 2027-2028",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "physical"
+      ],
+      "type": "Fellowship",
+      "deadline": null,
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: Unspecified Applications are open for the Cornell Tech Digital Life Initiative Postdoc Fellowship 2027-2028. The Digital Life Initiative (DLI) is pleased to invite applications for its 2027-28 postdoctoral research fellowship...",
+      "note": "Found automatically on 2026-12-05. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/04/cornell-tech-digital-life-initiative-postdoc-fellowship-2027-2028/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-05"
+    },
+    {
+      "id": "6632fc9522",
+      "title": "Call for Proposals: Strengthening Civil Society Engagement, Advocacy and Women’s Rights Movement Building under SIARP 2.0",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "humanities"
+      ],
+      "type": "Research grant",
+      "deadline": "2026-12-16",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "The United Nations Entity for Gender Equality and the Empowerment of Women (UN Women) is inviting proposals from civil society organizations, networks, coalitions, and consortia across Africa under the Spotlight Initiative Africa Regional...",
+      "note": "Found automatically on 2026-12-05. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/fellowships/call-for-proposals-strengthening-civil-society-engagement-advocacy-and-womens-rights-movement-building-under-siarp-2-0/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-05"
     }
   ]
 }
