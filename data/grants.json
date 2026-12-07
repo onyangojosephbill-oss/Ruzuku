@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T12:51:37Z",
+  "updated": "2026-12-07T14:34:36Z",
   "grants": [
     {
       "id": "early-career-awards",
@@ -3187,6 +3187,101 @@
       "src": "fundsforNGOs (auto-found)",
       "auto": true,
       "found": "2026-12-05"
+    },
+    {
+      "id": "577dcf0650",
+      "title": "Cambridge Digital Minds Fellowship 2027 (Funded)",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "physical"
+      ],
+      "type": "Fellowship",
+      "deadline": "2027-01-31",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 31, 2027 Applications are open for the Cambridge Digital Minds Fellowship 2027. Cambridge Digital Minds is a research group at the University of Cambridge, led by Lucius Caviola. They work on open questions about digital...",
+      "note": "Found automatically on 2026-12-07. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/07/cambridge-digital-minds-fellowship-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-07"
+    },
+    {
+      "id": "4b0423df2c",
+      "title": "Call for Applications: Claude Ake Visiting Chair 2027 (up to 30,000 SEK)",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "humanities"
+      ],
+      "type": "Research grant",
+      "deadline": "2027-02-01",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: February 1, 2027 Applications are open for the Claude Ake Visiting Chair 2027. The Claude Ake Visiting Chair is designed for social scientists from African universities who champion social justice and specialise in areas such as...",
+      "note": "Found automatically on 2026-12-07. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/07/claude-ake-visiting-chair-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-07"
+    },
+    {
+      "id": "befe143e7a",
+      "title": "OpenAI Foundation Fellowship 2027",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "physical"
+      ],
+      "type": "Fellowship",
+      "deadline": "2027-01-06",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 6, 2027 Applications for the OpenAI Foundation Fellowship 2027 are now open. The OpenAI Foundation Fellowship is a selective, two-year paid Fellowship connecting engineers with leading nonprofits using AI to serve...",
+      "note": "Found automatically on 2026-12-07. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/07/openai-foundation-fellowship-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-07"
+    },
+    {
+      "id": "9cc7f2d8ec",
+      "title": "4th Rebecca H. Rhodes African Inclusive Literacy Research Prize 2027 ($5,000 prize)",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "humanities"
+      ],
+      "type": "Research grant",
+      "deadline": "2027-02-14",
+      "amount": "$5,000",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: February 14, 2027 Applications are open for the 4th Rebecca H. Rhodes African Inclusive Literacy Research Prize 2027. ADEA and the Comparative and International Education Society (CIES) invite African scholars and practitioners...",
+      "note": "Found automatically on 2026-12-07. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/07/4th-rebecca-h-rhodes-african-inclusive-literacy-research-prize-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-07"
+    },
+    {
+      "id": "d303e1257a",
+      "title": "Apply Now for Minority Co-Production Grants",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "any"
+      ],
+      "type": "Research grant",
+      "deadline": null,
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "The IDFA Bertha Fund (IBF) is a dedicated initiative supporting independent, author-driven documentary filmmaking in regions with limited access to funding and distribution. Offered by the International Documentary Film Festival Amsterdam...",
+      "note": "Found automatically on 2026-12-07. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/fellowships/apply-now-for-minority-co-production-grants/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-07"
     }
   ]
 }
