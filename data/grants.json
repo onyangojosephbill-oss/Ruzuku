@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T14:34:36Z",
+  "updated": "2026-12-08T15:07:20Z",
   "grants": [
     {
       "id": "early-career-awards",
@@ -3282,6 +3282,63 @@
       "src": "fundsforNGOs (auto-found)",
       "auto": true,
       "found": "2026-12-07"
+    },
+    {
+      "id": "8a267e9c18",
+      "title": "IWMF Alicia C. Shepard Legacy Fellowship 2027 (up to $3,500)",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "any"
+      ],
+      "type": "Fellowship",
+      "deadline": "2027-01-11",
+      "amount": "Up to $3,500",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 11, 2027 Applications are open for the IWMF Alicia C. Shepard Legacy Fellowship 2027. Alicia “Lisa” Cobb Shepard believed in asking difficult questions, taking chances, and helping others find their voice. An...",
+      "note": "Found automatically on 2026-12-08. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/08/iwmf-alicia-c-shepard-legacy-fellowship-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-08"
+    },
+    {
+      "id": "72a918d61d",
+      "title": "Applications Open for Elevate Africa Mid-Career Leadership Fellowship",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "any"
+      ],
+      "type": "Fellowship",
+      "deadline": null,
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "The Elevate Africa Fellowship is a prestigious program aimed at mid-career African professionals with a minimum of 10 years of experience. Designed to enhance leadership capabilities and influence, the fellowship supports individuals...",
+      "note": "Found automatically on 2026-12-08. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/fellowships/applications-open-for-elevate-africa-mid-career-leadership-fellowship/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-08"
+    },
+    {
+      "id": "45b7e5622c",
+      "title": "Apply Now for Leukemia Research Grant Program",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "any"
+      ],
+      "type": "Research grant",
+      "deadline": null,
+      "amount": "Up to $200,000",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "The Leukemia Research Foundation is offering the New Investigator Research Grant Program, providing up to $200,000 over two years to support innovative research projects with potential impacts on leukemia. The program is open to new...",
+      "note": "Found automatically on 2026-12-08. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/fellowships/apply-now-for-leukemia-research-grant-program/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-08"
     }
   ]
 }
