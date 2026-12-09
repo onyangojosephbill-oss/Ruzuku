@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:07:20Z",
+  "updated": "2026-12-09T17:34:32Z",
   "grants": [
     {
       "id": "early-career-awards",
@@ -3339,6 +3339,64 @@
       "src": "fundsforNGOs (auto-found)",
       "auto": true,
       "found": "2026-12-08"
+    },
+    {
+      "id": "70f881b352",
+      "title": "United Nations DESA Fellowships Programme for Technical Cooperation Capacity Building & Human Resources Development 2026",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "any"
+      ],
+      "type": "Fellowship",
+      "deadline": "2027-01-07",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 7, 2027 The Call for Applications for the UN DESA Fellowships Programme for Technical Cooperation Capacity Building and Human Resources Development 2026 edition is now open. This round of the Programme offers a total of...",
+      "note": "Found automatically on 2026-12-09. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/09/un-desa-fellowships-programme-for-technical-cooperation-capacity-building-human-resources-development-2026/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-09"
+    },
+    {
+      "id": "5014edeacc",
+      "title": "King Center on Global Development Predoctoral Research Fellows Program 2027-2028",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "humanities"
+      ],
+      "type": "Fellowship",
+      "deadline": "2027-01-04",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 4, 2027 Applications are open for the King Center on Global Development’s Predoctoral Research Fellows Program 2027. The King Center on Global Development’s Predoctoral Research Fellows program is a two-year, full-time...",
+      "note": "Found automatically on 2026-12-09. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/09/king-center-on-global-development-predoctoral-research-fellows-program-2027-2028/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-09"
+    },
+    {
+      "id": "0a22acca42",
+      "title": "Apply Now: Green RISE East Africa Fellowship Program",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "humanities",
+        "environment"
+      ],
+      "type": "Fellowship",
+      "deadline": null,
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "The Green RISE East Africa Fellowship, offered by Acumen in partnership with the Mastercard Foundation, is a six-month leadership program for entrepreneurs in East Africa. The program aims to empower women and youth living in poverty to...",
+      "note": "Found automatically on 2026-12-09. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/fellowships/apply-now-green-rise-east-africa-fellowship-program/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-09"
     }
   ]
 }
