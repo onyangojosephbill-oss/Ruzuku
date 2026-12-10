@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T17:34:32Z",
+  "updated": "2026-12-10T19:09:21Z",
   "grants": [
     {
       "id": "early-career-awards",
@@ -3397,6 +3397,46 @@
       "src": "fundsforNGOs (auto-found)",
       "auto": true,
       "found": "2026-12-09"
+    },
+    {
+      "id": "a48f70dbc8",
+      "title": "How Small Grants Can Help Children Obtain Birth Certificates and Claim Their Rights",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "humanities",
+        "health"
+      ],
+      "type": "Research grant",
+      "deadline": null,
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Unlocking Futures: The Power of Small Grants for Children’s Birth Registration and Rights The absence of a birth certificate is a silent barrier, preventing millions of children worldwide from accessing fundamental rights and...",
+      "note": "Found automatically on 2026-12-10. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-small-grants-can-help-children-obtain-birth-certificates-and-claim-their-rights/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-10"
+    },
+    {
+      "id": "f2918de1a1",
+      "title": "Where Indigenous Communities Can Seek Grants to Defend Land Rights",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "humanities",
+        "environment"
+      ],
+      "type": "Research grant",
+      "deadline": null,
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Indigenous communities worldwide face escalating challenges in defending their ancestral lands and waters from external pressures. These threats can range from large-scale development projects and resource extraction to climate change...",
+      "note": "Found automatically on 2026-12-10. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/where-indigenous-communities-can-seek-grants-to-defend-land-rights/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-10"
     }
   ]
 }
