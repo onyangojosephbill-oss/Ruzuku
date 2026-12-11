@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T19:09:21Z",
+  "updated": "2026-12-11T20:23:45Z",
   "grants": [
     {
       "id": "early-career-awards",
@@ -3437,6 +3437,44 @@
       "src": "fundsforNGOs (auto-found)",
       "auto": true,
       "found": "2026-12-10"
+    },
+    {
+      "id": "dc85ca227b",
+      "title": "Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "humanities"
+      ],
+      "type": "Fellowship",
+      "deadline": "2026-12-31",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: December 31, 2026 Applications are open for the Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027. The Institute for International and Comparative Law in Africa (ICLA) in the...",
+      "note": "Found automatically on 2026-12-11. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-11"
+    },
+    {
+      "id": "703cbd33e8",
+      "title": "Applications Open for OpenAI Nonprofit AI Engineering Fellowship",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "physical"
+      ],
+      "type": "Fellowship",
+      "deadline": "2027-01-06",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "The OpenAI Foundation Fellowship offers a unique, two-year paid opportunity for software engineers with applied AI skills to work with leading nonprofits worldwide. As a Fellow, you'll be a full-time employee of a nonprofit, leveraging...",
+      "note": "Found automatically on 2026-12-11. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/fellowships/applications-open-for-openai-nonprofit-ai-engineering-fellowship/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-11"
     }
   ]
 }
