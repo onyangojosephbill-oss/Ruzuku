@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T20:23:45Z",
+  "updated": "2026-12-12T19:12:27Z",
   "grants": [
     {
       "id": "early-career-awards",
@@ -3475,6 +3475,26 @@
       "src": "fundsforNGOs (auto-found)",
       "auto": true,
       "found": "2026-12-11"
+    },
+    {
+      "id": "b53d923dc4",
+      "title": "United Nations Convention to Combat Desertification (UNCCD) Land Hero 2027-2028 ($1,000 grant)",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "humanities",
+        "environment"
+      ],
+      "type": "Research grant",
+      "deadline": "2027-01-15",
+      "amount": "$1,000",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 15, 2027 Applications are open for the UNCCD Land Hero 2027-2028. Are you a young person or part of a youth organization working to restore land, build resilience to drought or make land use more sustainable in your...",
+      "note": "Found automatically on 2026-12-12. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/12/unccd-land-hero-2027-2028/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-12"
     }
   ]
 }
