@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T19:12:27Z",
+  "updated": "2026-12-15T23:59:24Z",
   "grants": [
     {
       "id": "early-career-awards",
@@ -3495,6 +3495,63 @@
       "src": "Opportunity Desk, Africa (auto-found)",
       "auto": true,
       "found": "2026-12-12"
+    },
+    {
+      "id": "e4d0c3fc0f",
+      "title": "ETH for Development (ETH4D) Faculty Exchange Visiting Scientist Grant 2027 (up to 10,000 CHF)",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "any"
+      ],
+      "type": "Research grant",
+      "deadline": "2027-01-17",
+      "amount": "Up to 10,000 CHF",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 17, 2027 Applications are open for the ETH4D Visiting Scientist Grant 2027. ETH4D provides grants for visiting scientists, belonging to an academic institution in low and lower-middle income countries. The visiting...",
+      "note": "Found automatically on 2026-12-15. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/15/eth4d-faculty-exchange-visiting-scientist-grant-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-15"
+    },
+    {
+      "id": "99228fbd4d",
+      "title": "Penn-TNC Sustainability and Conservation Science Postdoctoral Fellowship 2027 ($70,000 stipend)",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "environment"
+      ],
+      "type": "Fellowship",
+      "deadline": "2027-01-08",
+      "amount": "$70,000",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 8, 2027 Applications are open for the Penn-TNC Sustainability and Conservation Science Postdoctoral Fellowship 2027. This postdoctoral fellowship program aims to bridge the excellence in academic research at the...",
+      "note": "Found automatically on 2026-12-15. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/15/penn-tnc-sustainability-and-conservation-science-postdoctoral-fellowship-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-15"
+    },
+    {
+      "id": "09254ef182",
+      "title": "ETH4D Faculty Exchange Teaching Stay Grants 2027 (up to 5,000 CHF)",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "any"
+      ],
+      "type": "Research grant",
+      "deadline": "2027-01-17",
+      "amount": "Up to 5,000 CHF",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 17, 2027 Applications are open for the ETH4D Faculty Exchange Teaching Stay Grants 2027. The ETH4D supports teaching activities of ETH scientists or ETH emeriti at partner institutions in low and lower-middle income...",
+      "note": "Found automatically on 2026-12-15. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/14/eth4d-faculty-exchange-teaching-stay-grants-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-15"
     }
   ]
 }
