@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T23:59:24Z",
+  "updated": "2026-12-16T15:00:28Z",
   "grants": [
     {
       "id": "early-career-awards",
@@ -3552,6 +3552,101 @@
       "src": "Opportunity Desk, Africa (auto-found)",
       "auto": true,
       "found": "2026-12-15"
+    },
+    {
+      "id": "7303c86a66",
+      "title": "Instituut Gak Fellowship at NIAS 2027-2028 (Stipend available)",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "humanities"
+      ],
+      "type": "Fellowship",
+      "deadline": "2027-01-04",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 4, 2027 Applications are open for the Instituut Gak Fellowship at NIAS 2027-2028. The fellowship allows researchers to concentrate fully on a topic in social security or labour market policy. Fellows may produce new...",
+      "note": "Found automatically on 2026-12-16. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/16/instituut-gak-fellowship-at-nias-2027-2028/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-16"
+    },
+    {
+      "id": "3affc1d161",
+      "title": "Presidential Precinct Global Democracy Fellowship 2027 (Funded)",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "any"
+      ],
+      "type": "Fellowship",
+      "deadline": "2027-01-08",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 8, 2027 Applications are invited for the Presidential Precinct Global Democracy Fellowship 2027. The Global Democracy Fellowship brings together leaders working to strengthen civil society and democratic institutions in...",
+      "note": "Found automatically on 2026-12-16. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/16/presidential-precinct-global-democracy-fellowship-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-16"
+    },
+    {
+      "id": "dc719198af",
+      "title": "Little Big Fellowship 2027 for Nonprofit and Social Enterprise Leaders",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "any"
+      ],
+      "type": "Fellowship",
+      "deadline": "2027-01-17",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 17, 2027 Are you leading a social impact organization in its early stages? Applications are open for the Little Big Fellowship 2027. Join this 8-month fellowship, February to September 2027, for funder readiness training...",
+      "note": "Found automatically on 2026-12-16. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/16/little-big-fellowship-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-16"
+    },
+    {
+      "id": "041d17664e",
+      "title": "Call for Proposals: WACA ResIP 2 Funding for Research Institutions",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "environment"
+      ],
+      "type": "Research grant",
+      "deadline": "2027-01-22",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "The Regional Partnership for the Conservation of the Coastal and Marine Zone in West Africa (PRCM) and its partners have announced the 2nd Call for Proposals under the WACA ResIP 2 project. This funding initiative supports action research...",
+      "note": "Found automatically on 2026-12-16. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/fellowships/call-for-proposals-waca-resip-2-funding-for-research-institutions/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-16"
+    },
+    {
+      "id": "bbbf22bef7",
+      "title": "CFAs: Wallenberg-NTU Presidential Postdoctoral Fellowship",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "physical"
+      ],
+      "type": "Fellowship",
+      "deadline": "2026-12-31",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "The Wallenberg-NTU Presidential Postdoctoral Fellowship offers a unique opportunity for early-career researchers worldwide to conduct independent research at Nanyang Technological University (NTU) in Singapore and a Wallenberg Autonomous...",
+      "note": "Found automatically on 2026-12-16. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/cat/cfas-wallenberg-ntu-presidential-postdoctoral-fellowship/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-16"
     }
   ]
 }
