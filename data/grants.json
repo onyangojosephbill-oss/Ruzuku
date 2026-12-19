@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T10:44:04Z",
+  "updated": "2026-12-19T09:49:49Z",
   "grants": [
     {
       "id": "early-career-awards",
@@ -3744,6 +3744,63 @@
       "src": "fundsforNGOs (auto-found)",
       "auto": true,
       "found": "2026-12-17"
+    },
+    {
+      "id": "4f9bd39b81",
+      "title": "Africa AiPreneur Prize 2027 ($200,000 grand prize)",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "physical"
+      ],
+      "type": "Research grant",
+      "deadline": "2027-01-22",
+      "amount": "$200,000",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 22, 2027 Applications are invited for the Africa AiPreneur Prize 2027. The Africa AiPreneur Prize is a flagship annual competition powered by Cassava Technologies and AISCA. Cassava Technologies is an open platform where...",
+      "note": "Found automatically on 2026-12-19. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-19"
+    },
+    {
+      "id": "7e5320ee68",
+      "title": "AILA International Fellowship 2027",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "any"
+      ],
+      "type": "Fellowship",
+      "deadline": "2027-01-11",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 11, 2027 Applications are open for the AILA International Fellowship 2027. The AILA International Fellowship immerses global leaders in an intensive and exciting week of conversations with CSIS experts, experiential...",
+      "note": "Found automatically on 2026-12-19. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/18/aila-international-fellowship-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-19"
+    },
+    {
+      "id": "f307e1dcb6",
+      "title": "Coasted Code STEM Educators Fellowship 2027",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "physical"
+      ],
+      "type": "Fellowship",
+      "deadline": null,
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: Ongoing Applications are open for the Coasted Code STEM Educators Fellowship 2027. A fellowship for teachers and early-career educators who want to bring coding, AI and STEM into their schools, with training and support from the...",
+      "note": "Found automatically on 2026-12-19. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/18/coasted-code-stem-educators-fellowship-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-19"
     }
   ]
 }
