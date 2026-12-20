@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T09:49:49Z",
+  "updated": "2026-12-20T09:52:52Z",
   "grants": [
     {
       "id": "early-career-awards",
@@ -3801,6 +3801,27 @@
       "src": "Opportunity Desk, Africa (auto-found)",
       "auto": true,
       "found": "2026-12-19"
+    },
+    {
+      "id": "1ed34658c2",
+      "title": "Submissions Open for Advanced and Translational Training Fellowship",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "health",
+        "physical",
+        "environment"
+      ],
+      "type": "Fellowship",
+      "deadline": "2027-02-15",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "The African STARS Fellowship 2027, offered by the Centre for Epidemic Response and Innovation (CERI) and the Center for Africa’s Resilience to Epidemics (CARE), provides advanced training for early-career African scientists in genomics,...",
+      "note": "Found automatically on 2026-12-20. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/fellowships/submissions-open-for-advanced-and-translational-training-fellowship/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-20"
     }
   ]
 }
