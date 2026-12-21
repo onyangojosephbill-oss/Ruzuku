@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T09:52:52Z",
+  "updated": "2026-12-21T11:28:34Z",
   "grants": [
     {
       "id": "early-career-awards",
@@ -3822,6 +3822,45 @@
       "src": "fundsforNGOs (auto-found)",
       "auto": true,
       "found": "2026-12-20"
+    },
+    {
+      "id": "d974950b82",
+      "title": "Call for Proposals: Research Grants on University Ecosystems",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "humanities"
+      ],
+      "type": "Research grant",
+      "deadline": "2027-01-16",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "The Council for the Development of Social Science Research in Africa (CODESRIA) invites African researchers to submit proposals for research grants on university ecosystems. This initiative, funded by the Andrew Carnegie Foundation,...",
+      "note": "Found automatically on 2026-12-21. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/fellowships/call-for-proposals-research-grants-on-university-ecosystems/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-21"
+    },
+    {
+      "id": "6559ec4cf6",
+      "title": "Submissions Open for Innovation Transfer Grants in Sustainable Food Systems",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "physical",
+        "environment"
+      ],
+      "type": "Research grant",
+      "deadline": "2027-02-14",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "The Innovation Transfer Grant under the STREAMING project is now open for applications. This opportunity aims to support the transfer, validation, and scaling of innovative solutions that contribute to sustainable food systems and enhance...",
+      "note": "Found automatically on 2026-12-21. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/fellowships/submissions-open-for-innovation-transfer-grants-in-sustainable-food-systems/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-21"
     }
   ]
 }
