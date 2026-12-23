@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T11:28:34Z",
+  "updated": "2026-12-23T11:07:37Z",
   "grants": [
     {
       "id": "early-career-awards",
@@ -3861,6 +3861,83 @@
       "src": "fundsforNGOs (auto-found)",
       "auto": true,
       "found": "2026-12-21"
+    },
+    {
+      "id": "a2b03a9022",
+      "title": "DELTAS Africa Platform Track E Cardiometabolic Disease Implementation Research",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "health"
+      ],
+      "type": "Research grant",
+      "deadline": null,
+      "amount": "Up to US$4.35 million",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "The Science for Africa Foundation is accepting applications for Track E – Cardiometabolic Disease Implementation Research, offering grants of up to US$4.35 million to African-led consortia improving the prevention and management of...",
+      "note": "Found automatically on 2026-12-23. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/fellowships/deltas-africa-platform-track-e-cardiometabolic-disease-implementation-research/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-23"
+    },
+    {
+      "id": "dad50aa8d7",
+      "title": "DELTAS Africa Platform Track D AI and Data-Driven Discovery Research",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "health",
+        "physical"
+      ],
+      "type": "Research grant",
+      "deadline": null,
+      "amount": "Up to US$6 million",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "The Science for Africa Foundation is accepting applications for Track D – AI and Data-Driven Discovery Research under the DELTAS Africa Platform, offering grants of up to US$6 million to African-led consortia advancing knowledge of human...",
+      "note": "Found automatically on 2026-12-23. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/fellowships/deltas-africa-platform-track-d-ai-and-data-driven-discovery-research/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-23"
+    },
+    {
+      "id": "f71790fb70",
+      "title": "DELTAS Africa Platform: Infectious Disease Clinical Research",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "health"
+      ],
+      "type": "Research grant",
+      "deadline": null,
+      "amount": "Up to US$6 million",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "The Science for Africa Foundation is accepting applications for Track C – Infectious Disease Clinical Research under the DELTAS Africa Platform, offering grants of up to US$6 million to African-led consortia generating clinical evidence on...",
+      "note": "Found automatically on 2026-12-23. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/fellowships/deltas-africa-platform-infectious-disease-clinical-research/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-23"
+    },
+    {
+      "id": "15e5d7cb57",
+      "title": "DELTAS Africa Platform Track B Mental Health Research",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "health"
+      ],
+      "type": "Research grant",
+      "deadline": null,
+      "amount": "Up to US$6 million",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "The Science for Africa Foundation is accepting applications for Track B – Mental Health Research under the DELTAS Africa Platform, offering grants of up to US$6 million to African-led consortia researching depression, anxiety disorders and...",
+      "note": "Found automatically on 2026-12-23. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/fellowships/deltas-africa-platform-track-b-mental-health-research/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-23"
     }
   ]
 }
