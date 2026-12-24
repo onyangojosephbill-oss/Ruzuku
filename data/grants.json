@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T11:07:37Z",
+  "updated": "2026-12-24T11:07:54Z",
   "grants": [
     {
       "id": "early-career-awards",
@@ -3938,6 +3938,82 @@
       "src": "fundsforNGOs (auto-found)",
       "auto": true,
       "found": "2026-12-23"
+    },
+    {
+      "id": "a5aee0d85b",
+      "title": "UNIDIR Women in AI Bootcamp 2027",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "physical"
+      ],
+      "type": "Fellowship",
+      "deadline": "2027-01-20",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 20, 2027 Applications are open for the UNIDIR Women in AI Bootcamp 2027. The bootcamp will take place in Nairobi, Kenya, from Sunday 11 to Tuesday 13 April 2027, ahead of the REAIM Summit 2027 hosted by Kenya. The...",
+      "note": "Found automatically on 2026-12-24. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/24/unidir-women-in-ai-bootcamp-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-24"
+    },
+    {
+      "id": "483d174f4c",
+      "title": "Thriving Girls Fellowship Program 2027 ($5,000 grant)",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "any"
+      ],
+      "type": "Fellowship",
+      "deadline": "2027-01-11",
+      "amount": "$5,000",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 11, 2027 Applications are open for the Thriving Girls Fellowship Program 2027. The Thriving Girls Fellowship program was established to support knowledge generation around critical themes identified by the AMPLIFY Girls...",
+      "note": "Found automatically on 2026-12-24. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/21/thriving-girls-fellowship-program-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-24"
+    },
+    {
+      "id": "acee139477",
+      "title": "Alliance for Medical Access 2027 Call for Proposals",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "health"
+      ],
+      "type": "Research grant",
+      "deadline": "2027-01-15",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 15, 2027 Alliance for Medical Access is opening its 2027 Call for Proposals: a targeted, time-bound call for local health organizations in Africa and Asia carrying concrete healthcare-access projects. For this cycle, and...",
+      "note": "Found automatically on 2026-12-24. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/21/alliance-for-medical-access-2027-call-for-proposals/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-24"
+    },
+    {
+      "id": "7fd09b1262",
+      "title": "Columbia SPS CUNY Fellowship 2027 (Funded)",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "humanities"
+      ],
+      "type": "Fellowship",
+      "deadline": "2027-01-07",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 7, 2027 Applications are open for the Columbia SPS CUNY Fellowship 2027. Building on the success of the Columbia HBCU Fellowship, this program at SPS aims to provide high-achieving recent CUNY graduates access to...",
+      "note": "Found automatically on 2026-12-24. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/21/columbia-sps-cuny-fellowship-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-24"
     }
   ]
 }
