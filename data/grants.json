@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T11:17:26Z",
+  "updated": "2026-12-28T12:44:50Z",
   "grants": [
     {
       "id": "early-career-awards",
@@ -4130,6 +4130,45 @@
       "src": "Opportunity Desk, Africa (auto-found)",
       "auto": true,
       "found": "2026-12-25"
+    },
+    {
+      "id": "271855140e",
+      "title": "Call for Applications: Africa Climate Mobility Program",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "humanities",
+        "environment"
+      ],
+      "type": "Research grant",
+      "deadline": null,
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "The Africa Climate Mobility Academy invites emerging African researchers to participate in a research training and mentoring programme exploring the relationship between climate change, human mobility and sustainable development. Jointly...",
+      "note": "Found automatically on 2026-12-28. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/fellowships/call-for-applications-africa-climate-mobility-program/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-28"
+    },
+    {
+      "id": "1891811fdf",
+      "title": "Call for Proposals: EU CERC Grants for Business Support Organisations Advancing Circular Economy",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "any"
+      ],
+      "type": "Research grant",
+      "deadline": null,
+      "amount": "EUR 200,000",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "The EU Circular Economy Resource Centre (EU CERC) has launched a Call for Proposals to select two Business Support Organisations (BSOs) to implement business development programmes supporting circular economy enterprises in West Africa....",
+      "note": "Found automatically on 2026-12-28. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/fellowships/call-for-proposals-eu-cerc-grants-for-business-support-organisations-advancing-circular-economy/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-28"
     }
   ]
 }
