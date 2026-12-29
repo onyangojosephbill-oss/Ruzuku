@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T12:44:50Z",
+  "updated": "2026-12-29T11:57:05Z",
   "grants": [
     {
       "id": "early-career-awards",
@@ -4169,6 +4169,161 @@
       "src": "fundsforNGOs (auto-found)",
       "auto": true,
       "found": "2026-12-28"
+    },
+    {
+      "id": "4cd8fddd8d",
+      "title": "Commonwealth Young Leaders Fellowship 2027",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "environment"
+      ],
+      "type": "Fellowship",
+      "deadline": "2027-01-05",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 5, 2027 Applications are open for the Commonwealth Young Leaders Fellowship 2027. The Fellowship is the flagship leadership programme of the Commonwealth Leaders Academy. It equips emerging leaders with the skills,...",
+      "note": "Found automatically on 2026-12-29. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/29/commonwealth-young-leaders-fellowship-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-29"
+    },
+    {
+      "id": "faf0396985",
+      "title": "K-12 Formative Education Grant Competition 2027 (up to $40,000 in grants)",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "humanities"
+      ],
+      "type": "Research grant",
+      "deadline": "2027-01-10",
+      "amount": "Up to $40,000",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 10, 2027 Applications are open for the K-12 Formative Education Grant Competition 2027. The Transformative Education Lab (TLab) at Boston College invites K–12 educators and school professionals worldwide to apply for the...",
+      "note": "Found automatically on 2026-12-29. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/28/k-12-formative-education-grant-competition-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-29"
+    },
+    {
+      "id": "77dba2cacb",
+      "title": "Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027",
+      "funder": "Opportunity Desk, Africa",
+      "scope": "international",
+      "cats": [
+        "health"
+      ],
+      "type": "Fellowship",
+      "deadline": "2027-01-31",
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Deadline: January 31, 2027 Applications are open for the Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027. The PHEPRR Fellowship is a 6-month training program funded by the United States Centers...",
+      "note": "Found automatically on 2026-12-29. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://opportunitydesk.org/2026/12/28/pheprr-fellowship-program-2027/",
+      "src": "Opportunity Desk, Africa (auto-found)",
+      "auto": true,
+      "found": "2026-12-29"
+    },
+    {
+      "id": "60c6a7ffc7",
+      "title": "How South African NGOs Can Navigate Funding Reductions: Corporate Giving, Social Enterprise and Alternative Grants in 2027",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "environment"
+      ],
+      "type": "Research grant",
+      "deadline": null,
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Navigating the Shifting Sands: South African NGOs and Funding Resilience in 2027 The non-profit sector in South Africa, like much of the global landscape, faces a dynamic funding environment. Projections for 2027 indicate a continuation of...",
+      "note": "Found automatically on 2026-12-29. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-south-african-ngos-can-navigate-funding-reductions-corporate-giving-social-enterprise-and-alternative-grants-in-2027/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-29"
+    },
+    {
+      "id": "ca18a8845f",
+      "title": "Humanitarian Funding for South African NGOs: Exploring International Grants for Disaster Relief, Food Security and Vulnerable Communities in 2027",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "humanities",
+        "environment"
+      ],
+      "type": "Research grant",
+      "deadline": null,
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Navigating the Humanitarian Funding Landscape in South Africa for 2027 South African NGOs play a critical role in addressing the nation’s multifaceted humanitarian challenges, from natural disasters and food insecurity to the ongoing needs...",
+      "note": "Found automatically on 2026-12-29. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/humanitarian-funding-for-south-african-ngos-exploring-international-grants-for-disaster-relief-food-security-and-vulnerable-communities-in-2027/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-29"
+    },
+    {
+      "id": "c0fb70889f",
+      "title": "Humanitarian Grants for NGOs in Uganda: Funding Strategies for Refugee Assistance, Healthcare and Emergency Response in 2027",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "humanities",
+        "health"
+      ],
+      "type": "Research grant",
+      "deadline": null,
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Navigating the Humanitarian Funding Landscape in Uganda for 2027: Strategies for NGOs in Refugee Assistance, Healthcare, and Emergency Response Uganda continues to be a critical humanitarian nexus, hosting one of the largest refugee...",
+      "note": "Found automatically on 2026-12-29. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/humanitarian-grants-for-ngos-in-uganda-funding-strategies-for-refugee-assistance-healthcare-and-emergency-response-in-2027/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-29"
+    },
+    {
+      "id": "a4ed51a7c7",
+      "title": "Epidemic Preparedness Funding for NGOs in India: International Grants, CSR Opportunities and Public Health Partnerships",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "health"
+      ],
+      "type": "Research grant",
+      "deadline": null,
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Understanding the Landscape: Epidemic Preparedness Funding for NGOs in India The recent global health crises have underscored the indispensable role of Non-Governmental Organizations (NGOs) in bolstering epidemic preparedness and response...",
+      "note": "Found automatically on 2026-12-29. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/epidemic-preparedness-funding-for-ngos-in-india-international-grants-csr-opportunities-and-public-health-partnerships/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-29"
+    },
+    {
+      "id": "8942434f02",
+      "title": "How Kenyan NGOs Can Adapt to Funding Cuts in 2027: Local Fundraising, Corporate Partnerships and International Grants",
+      "funder": "fundsforNGOs",
+      "scope": "kenya",
+      "cats": [
+        "health",
+        "environment"
+      ],
+      "type": "Research grant",
+      "deadline": null,
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Navigating the Shifting Sands: Kenyan NGOs’ Funding Resilience for 2027 The landscape of international aid is undergoing a significant transformation, with recent years witnessing sharp declines in traditional funding streams for NGOs...",
+      "note": "Found automatically on 2026-12-29. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-kenyan-ngos-can-adapt-to-funding-cuts-in-2027-local-fundraising-corporate-partnerships-and-international-grants/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-29"
     }
   ]
 }
