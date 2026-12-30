@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T11:57:05Z",
+  "updated": "2026-12-30T11:29:43Z",
   "grants": [
     {
       "id": "early-career-awards",
@@ -4324,6 +4324,105 @@
       "src": "fundsforNGOs (auto-found)",
       "auto": true,
       "found": "2026-12-29"
+    },
+    {
+      "id": "7d92afc1b7",
+      "title": "46. How NGOs Can Use Community Data and Local Evidence to Strengthen Grant Applications",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "humanities"
+      ],
+      "type": "Research grant",
+      "deadline": null,
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Establishing Urgency with Local Data Grantmakers increasingly demand robust evidence to justify funding requests. For NGOs, particularly those operating at the grassroots level in developing countries, demonstrating a clear and pressing...",
+      "note": "Found automatically on 2026-12-30. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/46-how-ngos-can-use-community-data-and-local-evidence-to-strengthen-grant-applications/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-30"
+    },
+    {
+      "id": "ddefae4d03",
+      "title": "15 Green Business Ideas That NGOs Can Develop to Attract Grants and Generate Income",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "health",
+        "environment"
+      ],
+      "type": "Research grant",
+      "deadline": null,
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Leveraging Green Business Models for NGO Sustainability and Impact Non-governmental organizations (NGOs) worldwide are increasingly seeking diversified funding streams beyond traditional grants to ensure long-term sustainability and...",
+      "note": "Found automatically on 2026-12-30. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/15-green-business-ideas-that-ngos-can-develop-to-attract-grants-and-generate-income/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-30"
+    },
+    {
+      "id": "3005578124",
+      "title": "The Ultimate 2027 Donor Research Cheat Sheet for Emergency and Humanitarian Equipment Grants in Africa",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "humanities"
+      ],
+      "type": "Research grant",
+      "deadline": null,
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Meta Description: Navigate the complex landscape of 2027 emergency and humanitarian equipment grants in Africa with this definitive research cheat sheet. Discover key donors, funding windows, and strategic approaches for securing vital...",
+      "note": "Found automatically on 2026-12-30. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/the-ultimate-2027-donor-research-cheat-sheet-for-emergency-and-humanitarian-equipment-grants-in-africa/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-30"
+    },
+    {
+      "id": "8d340d46c3",
+      "title": "How NGOs Can Secure Seed Funding for Youth-Led Environmental Innovations",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "humanities",
+        "health",
+        "physical"
+      ],
+      "type": "Research grant",
+      "deadline": null,
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "Securing seed funding for youth-led environmental innovations presents a significant opportunity for Non-Governmental Organizations (NGOs) to amplify the impact of young environmental leaders. These early-stage investments are crucial for...",
+      "note": "Found automatically on 2026-12-30. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-ngos-can-secure-seed-funding-for-youth-led-environmental-innovations/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-30"
+    },
+    {
+      "id": "c13f051933",
+      "title": "CFAs: merSETA Discretionary Grant Special Funding Window for 2026/27 Specific Initiatives (South Africa)",
+      "funder": "fundsforNGOs",
+      "scope": "international",
+      "cats": [
+        "humanities",
+        "physical"
+      ],
+      "type": "Research grant",
+      "deadline": null,
+      "amount": "Not stated in the announcement",
+      "who": "Not stated in the announcement. Open the funder page for eligibility.",
+      "summary": "The Manufacturing, Engineering and Related Services Sector Education and Training Authority (merSETA) invites applications for its Discretionary Grant Special Funding Window for 2026/27 Specific Initiatives. The funding opportunity...",
+      "note": "Found automatically on 2026-12-30. A person has not checked this entry, so confirm the details on the funder page.",
+      "url": "https://www2.fundsforngos.org/fellowships/cfas-merseta-discretionary-grant-special-funding-window-for-2026-27-specific-initiatives-south-africa/",
+      "src": "fundsforNGOs (auto-found)",
+      "auto": true,
+      "found": "2026-12-30"
     }
   ]
 }
